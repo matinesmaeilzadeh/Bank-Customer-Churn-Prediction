@@ -1,1 +1,13 @@
-# Bank-Customer-Churn-Prediction
+# Bank Customer Churn Prediction
+
+پروژه پیش‌بینی ریزش مشتریان بانک با استفاده از الگوریتم‌های یادگیری ماشین.
+
+## ساختار پروژه
+
+- `main.ipynb` نوت‌بوک اصلی تحلیل و مدل‌سازی
+- `data/raw` دیتاست خام
+- `data/processed` داده پاک‌سازی‌شده
+- `models` مدل‌ها و ابزارهای ذخیره‌شده
+- `reports` نمودارها و تصاویر گزارش
+- `results` جدول نتایج مدل‌ها
+- `article` مقاله مرجع
